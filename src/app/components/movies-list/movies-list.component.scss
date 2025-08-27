@@ -1,0 +1,12 @@
+.movies-container {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.add-movie {
+  display: flex;
+  gap: 8px;
+}

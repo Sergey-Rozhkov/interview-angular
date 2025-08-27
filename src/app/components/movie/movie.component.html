@@ -1,0 +1,13 @@
+<app-card>
+  <div card-header>{{ movie.name }}</div>
+  <div card-body>
+    Статус:
+    <span [class.online]="movie.isOnline">{{ movie.isOnline ? 'Онлайн' : 'Не онлайн' }}</span>
+  </div>
+  <div card-actions>
+    <button (click)="onToggleStatus()">
+      {{ movie.isOnline ? 'Выключить' : 'Включить' }}
+    </button>
+    <button (click)="onDelete()">Удалить</button>
+  </div>
+</app-card>

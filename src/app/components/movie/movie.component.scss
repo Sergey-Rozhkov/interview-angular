@@ -1,0 +1,27 @@
+.movie-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.movie-status {
+  margin: 0 12px;
+}
+
+.movie-status.online {
+  color: green;
+  font-weight: bold;
+}
+
+button {
+  margin-left: 8px;
+}
+
+.online {
+  color: green;
+  font-weight: bold;
+}

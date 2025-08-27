@@ -1,0 +1,22 @@
+<div class="movies-container">
+  <h2>Список фильмов</h2>
+
+  <input [formControl]="searchControl" placeholder="Поиск (мин. 3 символа)" type="text"/>
+
+  <div *ngIf="(movies$ | async) as movies">
+    <app-movie
+      (delete)="deleteMovie($event)"
+      (toggleStatus)="updateMovie($event)"
+      *ngFor="let movie of movies"
+      [movie]="movie">
+    </app-movie>
+    <div *ngIf="movies.length === 0">Нет фильмов</div>
+  </div>
+
+  <div class="add-movie">
+    <input [formControl]="newMovieControl" placeholder="Название фильма" type="text"/>
+    <button (click)="addMovie()">Добавить фильм</button>
+  </div>
+
+  <button (click)="setAllOnline()">Сделать все фильмы онлайн</button>
+</div>
